@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/GameMenu.unity
+    guid: 220110f849918f644a2e119b14f8bf00
+  - enabled: 1
+    path: Assets/Scenes/Game.unity
+    guid: cd800868fb80d93499f424931676debd
+  - enabled: 1
+    path: Assets/Scenes/MapGenerationDebug.unity
+    guid: e40ffb555361572438640dec3157861b
+  - enabled: 1
+    path: Assets/Scenes/PathFinding.unity
+    guid: 87127ef66c10c1e41858b0ed1fbcc810
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: 21e82b68274697643b08ec802785c885, type: 2}
